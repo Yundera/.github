@@ -1,6 +1,6 @@
 ## Yundera: your own server online, in one click
 
-**Yundera (by Aptero) is a managed Personal Cloud Server: your own server online, with Nextcloud, Immich, Jellyfin and 90+ open-source apps installed in one click on your own domain, with automatic HTTPS. No hardware, no setup, no maintenance. €19.99/month, 7-day free trial.**
+**Yundera (by Aptero) is a managed Personal Cloud Server: your own server online, with Nextcloud, Immich, Jellyfin and 90+ open-source apps installed in one click on your own domain, with automatic HTTPS. No hardware, no setup, no maintenance. Choose your server plan, 7-day free trial.**
 
 > **Open-source server, paid managed hosting.** Everything that runs on your server is open source (MIT / Apache-2.0). The platform that provisions and operates servers is proprietary. [Full licensing details](https://github.com/Yundera/yundera-root#licensing)
 
