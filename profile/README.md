@@ -50,6 +50,11 @@ No lock-in. No hidden SaaS dependencies. Open source, running on your own infras
 
 Each repository is focused, modular and designed to be reusable.
 
+Easy simple interface named Maison:
+<p align="left">
+  <img src="https://yundera.com/web/image/2023-b9ca9f4c/image.png" width="800" alt="Yundera Snapshot" />
+</p>
+
 ---
 
 ## Contributing
