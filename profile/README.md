@@ -10,7 +10,9 @@ As self-hosters, we were tired of spending time fixing broken updates, applying 
 Self-hosting gives freedom, but maintenance quietly becomes a burden. So we built an open-source Private Cloud Server stack that makes self-hosting reliable and accessible, in two layers:
 
 - **NSL.SH (MeshRouter)**: a free, MIT-licensed layer that brings any server or NAS online in one click. Every app gets its own subdomain (`app-you.nsl.sh`) with HTTPS, even behind CGNAT, with no port to open and no DNS to configure. It ships with **Maison**, our dashboard and app manager, an App Store of curated apps whose configurations are reviewed and kept up to date, single sign-on with 2FA in front of every app, and nightly self-updates. [nsl.sh](https://nsl.sh) · [mesh-router-root](https://github.com/Yundera/mesh-router-root)
-- **Yundera**: the same open stack on a server we provide and maintain for you. Think of it as a virtual NAS, available in one click: apps kept up to date by our team and by developers in the Yundera Creator Program, backups included, nothing to run at home. [yundera.com](https://yundera.com)
+- **Yundera**: the same open stack on a server we provide and maintain for you. Open-source server, paid managed hosting. **Everything that runs on your server is open source (MIT / Apache-2.0). The platform that provisions and operates servers is proprietary.**
+
+Think of it as a virtual NAS, available in one click: with Nextcloud, Immich, Jellyfin and 100+ open-source apps, on your own domain. No hardware, no setup. apps kept up to date by our team and by developers in the Yundera Creator Program, backups included, nothing to run at home. [yundera.com](https://yundera.com)
 
 If you already self-host, Yundera lets you forget about broken updates, manual fixes and regressions. If you are new to it, Yundera is a safe starting point: install apps knowing they are maintained, without configuring a domain or learning server administration.
 
